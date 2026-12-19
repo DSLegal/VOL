@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "instrument": "NQ",
+  "symbol": "NQ=F",
+  "contract": "Nasdaq 100 Mar 27",
+  "price": 28118.25,
+  "asOf": "2026-12-18T21:59:59.000Z",
+  "fetchedAt": "2026-12-19T14:21:27.782Z",
+  "provider": "Yahoo Finance",
+  "providerUrl": "https://finance.yahoo.com/quote/NQ=F/",
+  "exchange": "CME",
+  "indicative": true
+}
